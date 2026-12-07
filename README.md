@@ -1,4 +1,4 @@
-https://drive.google.com/file/d/1h6bLmxoNfVHlEt8rIsBOQCjgt4FRUgij/view?usp=sharing
+
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/trananhduc1422003) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anh-%C4%91%E1%BB%A9c-tr%E1%BA%A7n-32a458385/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@ucanh5705) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:trananhduc19762003@gmail.com) 
 
